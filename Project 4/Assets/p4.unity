@@ -623,8 +623,8 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 330921254}
         m_TargetAssemblyTypeName: RandomTest, Assembly-CSharp
-        m_MethodName: SendMessageUpwards
-        m_Mode: 5
+        m_MethodName: NewMessage
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -683,8 +683,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23d655fad591d4765a86c9b4940ba8d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RandomTest
-  displayText: {fileID: 0}
-  displayImage: {fileID: 2051112139}
+  dispayText: {fileID: 725628848}
   Results:
   - Fuecoco
   - Sprigatito
@@ -695,16 +694,6 @@ MonoBehaviour:
   - Litten
   - Rowlet
   - Popplio
-  Images:
-  - {fileID: 2800000, guid: 19ea3a0993de14857a1ba82493a90840, type: 3}
-  - {fileID: 2800000, guid: 169b59163402c45959dff33adb39fc45, type: 3}
-  - {fileID: 2800000, guid: 0f1309f4613d64344a2607d09f6c053b, type: 3}
-  - {fileID: 2800000, guid: 8ed3c313dbb154c7d91c3c43d286af75, type: 3}
-  - {fileID: 2800000, guid: fe700e88dea1d4b709ef00b3b122d0eb, type: 3}
-  - {fileID: 2800000, guid: 3c6056bfa6d4f42658e6f5c49091f10b, type: 3}
-  - {fileID: 2800000, guid: 24501542e694640f1b183681df3de5fb, type: 3}
-  - {fileID: 2800000, guid: 9d3cdd0c38b6f4b4fb3fb4d079f6dd8f, type: 3}
-  - {fileID: 2800000, guid: 4afdae0695a6143b8af36cd82886d7bb, type: 3}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1027,7 +1016,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u2014\u2014\u2014\u2014\u2014"
+  m_text: '
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1802,7 +1793,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1220, y: 432}
+  m_AnchoredPosition: {x: 1262, y: 349}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2051112139
